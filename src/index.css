@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #241313;
+  background: #f8f3f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f8f3f0;
+}
+
+button,
+a {
+  transition: all 0.25s ease;
+}
+
+.luxury-gradient {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,0.08), transparent 25%),
+    linear-gradient(135deg, #2b070d, #641521, #18070a);
+}
+
+.silver-shine {
+  background: linear-gradient(
+    120deg,
+    #777,
+    #f5f5f5,
+    #999,
+    #ffffff,
+    #777
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.cheetah-pattern {
+  background-color: #3a1114;
+  background-image:
+    radial-gradient(circle at 20% 30%, #111 0 5%, transparent 6%),
+    radial-gradient(circle at 70% 60%, #111 0 6%, transparent 7%),
+    radial-gradient(circle at 40% 80%, #8b5e3c 0 5%, transparent 6%);
+  background-size: 70px 70px;
+}
+
+.luxury-shadow {
+  box-shadow:
+    0 20px 50px rgba(45, 8, 15, 0.15);
+}
+
+.diamond {
+  transform: rotate(45deg);
+}
