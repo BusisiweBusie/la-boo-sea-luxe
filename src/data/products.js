@@ -3,6 +3,7 @@ export const products = [
     id: 1,
     name: "The Bordeaux Mini",
     category: "Bags",
+    sizes: ["One size"],
     price: 1499,
     description: "A petite structured bag designed for elegant everyday looks.",
     image:
@@ -33,6 +34,7 @@ export const products = [
     id: 4,
     name: "Ruby Stiletto",
     category: "Shoes",
+    sizes: ["UK 3", "UK 4", "UK 5", "UK 6", "UK 7", "UK 8"],
     price: 2499,
     description: "A glamorous statement heel designed for special occasions.",
     image:
