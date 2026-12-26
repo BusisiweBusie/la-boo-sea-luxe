@@ -116,7 +116,7 @@ function App() {
           <h2 className="mt-3 text-4xl text-[#4b0d16]">Contact La BoO-Sea Luxe</h2>
           <p className="mx-auto mt-4 max-w-xl leading-7 text-[#76565b]">Questions about a piece, sizing or an order? Get in touch with our team. Add your official business email and WhatsApp number before publishing this contact section.</p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
-            <a href="mailto:YOUR-EMAIL@example.com?subject=La%20BoO-Sea%20Luxe%20Enquiry" className="rounded-full bg-[#4b0d16] px-7 py-3 text-sm font-semibold text-white hover:bg-[#7b1e2b]">Email enquiries</a>
+            <span className="rounded-full border border-[#d8c9c4] bg-white px-7 py-3 text-sm text-[#76565b]">Business contact details to be added</span>
             <a href="#shop" className="rounded-full border border-[#4b0d16] px-7 py-3 text-sm font-semibold text-[#4b0d16] hover:bg-white">Browse collection</a>
           </div>
         </section>
